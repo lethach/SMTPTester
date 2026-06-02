@@ -101,7 +101,7 @@
             tabMain.Controls.Add(tabImap);
             tabMain.Dock = DockStyle.Fill;
             tabMain.Location = new Point(0, 0);
-            tabMain.Margin = new Padding(2, 2, 2, 2);
+            tabMain.Margin = new Padding(2);
             tabMain.Name = "tabMain";
             tabMain.SelectedIndex = 0;
             tabMain.Size = new Size(675, 427);
@@ -139,9 +139,9 @@
             tabSmtp.Controls.Add(cboProfiles);
             tabSmtp.Controls.Add(lblProfile);
             tabSmtp.Location = new Point(4, 24);
-            tabSmtp.Margin = new Padding(2, 2, 2, 2);
+            tabSmtp.Margin = new Padding(2);
             tabSmtp.Name = "tabSmtp";
-            tabSmtp.Padding = new Padding(2, 2, 2, 2);
+            tabSmtp.Padding = new Padding(2);
             tabSmtp.Size = new Size(667, 399);
             tabSmtp.TabIndex = 0;
             tabSmtp.Text = "SMTP";
@@ -149,20 +149,20 @@
             // 
             // txtSmtpLog
             // 
-            txtSmtpLog.Location = new Point(13, 278);
-            txtSmtpLog.Margin = new Padding(2, 2, 2, 2);
+            txtSmtpLog.Location = new Point(13, 307);
+            txtSmtpLog.Margin = new Padding(2);
             txtSmtpLog.Multiline = true;
             txtSmtpLog.Name = "txtSmtpLog";
             txtSmtpLog.ReadOnly = true;
             txtSmtpLog.ScrollBars = ScrollBars.Both;
-            txtSmtpLog.Size = new Size(641, 111);
+            txtSmtpLog.Size = new Size(641, 82);
             txtSmtpLog.TabIndex = 25;
             txtSmtpLog.WordWrap = false;
             // 
             // btnSmtpClearLog
             // 
-            btnSmtpClearLog.Location = new Point(223, 246);
-            btnSmtpClearLog.Margin = new Padding(2, 2, 2, 2);
+            btnSmtpClearLog.Location = new Point(223, 275);
+            btnSmtpClearLog.Margin = new Padding(2);
             btnSmtpClearLog.Name = "btnSmtpClearLog";
             btnSmtpClearLog.Size = new Size(90, 28);
             btnSmtpClearLog.TabIndex = 24;
@@ -172,8 +172,8 @@
             // 
             // btnSmtpSend
             // 
-            btnSmtpSend.Location = new Point(97, 246);
-            btnSmtpSend.Margin = new Padding(2, 2, 2, 2);
+            btnSmtpSend.Location = new Point(97, 275);
+            btnSmtpSend.Margin = new Padding(2);
             btnSmtpSend.Name = "btnSmtpSend";
             btnSmtpSend.Size = new Size(113, 28);
             btnSmtpSend.TabIndex = 23;
@@ -183,18 +183,18 @@
             // 
             // txtBody
             // 
-            txtBody.Location = new Point(97, 137);
-            txtBody.Margin = new Padding(2, 2, 2, 2);
+            txtBody.Location = new Point(97, 200);
+            txtBody.Margin = new Padding(2);
             txtBody.Multiline = true;
             txtBody.Name = "txtBody";
             txtBody.ScrollBars = ScrollBars.Vertical;
-            txtBody.Size = new Size(557, 101);
+            txtBody.Size = new Size(557, 70);
             txtBody.TabIndex = 22;
             // 
             // lblBody
             // 
             lblBody.AutoSize = true;
-            lblBody.Location = new Point(13, 139);
+            lblBody.Location = new Point(13, 202);
             lblBody.Margin = new Padding(2, 0, 2, 0);
             lblBody.Name = "lblBody";
             lblBody.Size = new Size(37, 15);
@@ -203,8 +203,8 @@
             // 
             // txtSubject
             // 
-            txtSubject.Location = new Point(97, 111);
-            txtSubject.Margin = new Padding(2, 2, 2, 2);
+            txtSubject.Location = new Point(97, 173);
+            txtSubject.Margin = new Padding(2);
             txtSubject.Name = "txtSubject";
             txtSubject.Size = new Size(557, 23);
             txtSubject.TabIndex = 21;
@@ -212,7 +212,7 @@
             // lblSubject
             // 
             lblSubject.AutoSize = true;
-            lblSubject.Location = new Point(13, 113);
+            lblSubject.Location = new Point(13, 175);
             lblSubject.Margin = new Padding(2, 0, 2, 0);
             lblSubject.Name = "lblSubject";
             lblSubject.Size = new Size(49, 15);
@@ -221,8 +221,8 @@
             // 
             // txtTo
             // 
-            txtTo.Location = new Point(97, 86);
-            txtTo.Margin = new Padding(2, 2, 2, 2);
+            txtTo.Location = new Point(97, 146);
+            txtTo.Margin = new Padding(2);
             txtTo.Name = "txtTo";
             txtTo.Size = new Size(557, 23);
             txtTo.TabIndex = 20;
@@ -230,7 +230,7 @@
             // lblTo
             // 
             lblTo.AutoSize = true;
-            lblTo.Location = new Point(13, 88);
+            lblTo.Location = new Point(13, 148);
             lblTo.Margin = new Padding(2, 0, 2, 0);
             lblTo.Name = "lblTo";
             lblTo.Size = new Size(23, 15);
@@ -239,8 +239,8 @@
             // 
             // txtFrom
             // 
-            txtFrom.Location = new Point(97, 61);
-            txtFrom.Margin = new Padding(2, 2, 2, 2);
+            txtFrom.Location = new Point(97, 119);
+            txtFrom.Margin = new Padding(2);
             txtFrom.Name = "txtFrom";
             txtFrom.Size = new Size(557, 23);
             txtFrom.TabIndex = 19;
@@ -248,7 +248,7 @@
             // lblFrom
             // 
             lblFrom.AutoSize = true;
-            lblFrom.Location = new Point(13, 62);
+            lblFrom.Location = new Point(13, 121);
             lblFrom.Margin = new Padding(2, 0, 2, 0);
             lblFrom.Name = "lblFrom";
             lblFrom.Size = new Size(38, 15);
@@ -257,8 +257,8 @@
             // 
             // txtPassword
             // 
-            txtPassword.Location = new Point(428, 61);
-            txtPassword.Margin = new Padding(2, 2, 2, 2);
+            txtPassword.Location = new Point(428, 92);
+            txtPassword.Margin = new Padding(2);
             txtPassword.Name = "txtPassword";
             txtPassword.Size = new Size(226, 23);
             txtPassword.TabIndex = 18;
@@ -267,7 +267,7 @@
             // lblPassword
             // 
             lblPassword.AutoSize = true;
-            lblPassword.Location = new Point(360, 62);
+            lblPassword.Location = new Point(360, 94);
             lblPassword.Margin = new Padding(2, 0, 2, 0);
             lblPassword.Name = "lblPassword";
             lblPassword.Size = new Size(60, 15);
@@ -276,8 +276,8 @@
             // 
             // txtUsername
             // 
-            txtUsername.Location = new Point(97, 61);
-            txtUsername.Margin = new Padding(2, 2, 2, 2);
+            txtUsername.Location = new Point(97, 92);
+            txtUsername.Margin = new Padding(2);
             txtUsername.Name = "txtUsername";
             txtUsername.Size = new Size(253, 23);
             txtUsername.TabIndex = 16;
@@ -285,7 +285,7 @@
             // lblUsername
             // 
             lblUsername.AutoSize = true;
-            lblUsername.Location = new Point(13, 62);
+            lblUsername.Location = new Point(13, 94);
             lblUsername.Margin = new Padding(2, 0, 2, 0);
             lblUsername.Name = "lblUsername";
             lblUsername.Size = new Size(63, 15);
@@ -297,8 +297,8 @@
             chkEnableSsl.AutoSize = true;
             chkEnableSsl.Checked = true;
             chkEnableSsl.CheckState = CheckState.Checked;
-            chkEnableSsl.Location = new Point(486, 86);
-            chkEnableSsl.Margin = new Padding(2, 2, 2, 2);
+            chkEnableSsl.Location = new Point(486, 67);
+            chkEnableSsl.Margin = new Padding(2);
             chkEnableSsl.Name = "chkEnableSsl";
             chkEnableSsl.Size = new Size(82, 19);
             chkEnableSsl.TabIndex = 8;
@@ -307,8 +307,8 @@
             // 
             // numPort
             // 
-            numPort.Location = new Point(397, 86);
-            numPort.Margin = new Padding(2, 2, 2, 2);
+            numPort.Location = new Point(397, 65);
+            numPort.Margin = new Padding(2);
             numPort.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             numPort.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             numPort.Name = "numPort";
@@ -319,7 +319,7 @@
             // lblPort
             // 
             lblPort.AutoSize = true;
-            lblPort.Location = new Point(360, 88);
+            lblPort.Location = new Point(360, 67);
             lblPort.Margin = new Padding(2, 0, 2, 0);
             lblPort.Name = "lblPort";
             lblPort.Size = new Size(32, 15);
@@ -328,8 +328,8 @@
             // 
             // txtHost
             // 
-            txtHost.Location = new Point(97, 86);
-            txtHost.Margin = new Padding(2, 2, 2, 2);
+            txtHost.Location = new Point(97, 65);
+            txtHost.Margin = new Padding(2);
             txtHost.Name = "txtHost";
             txtHost.Size = new Size(253, 23);
             txtHost.TabIndex = 5;
@@ -337,7 +337,7 @@
             // lblHost
             // 
             lblHost.AutoSize = true;
-            lblHost.Location = new Point(13, 88);
+            lblHost.Location = new Point(13, 67);
             lblHost.Margin = new Padding(2, 0, 2, 0);
             lblHost.Name = "lblHost";
             lblHost.Size = new Size(69, 15);
@@ -348,7 +348,7 @@
             // 
             chkRememberPasswords.AutoSize = true;
             chkRememberPasswords.Location = new Point(423, 35);
-            chkRememberPasswords.Margin = new Padding(2, 2, 2, 2);
+            chkRememberPasswords.Margin = new Padding(2);
             chkRememberPasswords.Name = "chkRememberPasswords";
             chkRememberPasswords.Size = new Size(142, 19);
             chkRememberPasswords.TabIndex = 5;
@@ -358,7 +358,7 @@
             // btnImportProfile
             // 
             btnImportProfile.Location = new Point(591, 8);
-            btnImportProfile.Margin = new Padding(2, 2, 2, 2);
+            btnImportProfile.Margin = new Padding(2);
             btnImportProfile.Name = "btnImportProfile";
             btnImportProfile.Size = new Size(62, 25);
             btnImportProfile.TabIndex = 7;
@@ -369,7 +369,7 @@
             // btnExportProfile
             // 
             btnExportProfile.Location = new Point(525, 8);
-            btnExportProfile.Margin = new Padding(2, 2, 2, 2);
+            btnExportProfile.Margin = new Padding(2);
             btnExportProfile.Name = "btnExportProfile";
             btnExportProfile.Size = new Size(62, 25);
             btnExportProfile.TabIndex = 6;
@@ -380,7 +380,7 @@
             // btnDuplicateProfile
             // 
             btnDuplicateProfile.Location = new Point(423, 8);
-            btnDuplicateProfile.Margin = new Padding(2, 2, 2, 2);
+            btnDuplicateProfile.Margin = new Padding(2);
             btnDuplicateProfile.Name = "btnDuplicateProfile";
             btnDuplicateProfile.Size = new Size(98, 25);
             btnDuplicateProfile.TabIndex = 4;
@@ -391,7 +391,7 @@
             // btnDeleteProfile
             // 
             btnDeleteProfile.Location = new Point(339, 33);
-            btnDeleteProfile.Margin = new Padding(2, 2, 2, 2);
+            btnDeleteProfile.Margin = new Padding(2);
             btnDeleteProfile.Name = "btnDeleteProfile";
             btnDeleteProfile.Size = new Size(80, 24);
             btnDeleteProfile.TabIndex = 3;
@@ -402,7 +402,7 @@
             // btnSaveProfile
             // 
             btnSaveProfile.Location = new Point(255, 33);
-            btnSaveProfile.Margin = new Padding(2, 2, 2, 2);
+            btnSaveProfile.Margin = new Padding(2);
             btnSaveProfile.Name = "btnSaveProfile";
             btnSaveProfile.Size = new Size(80, 24);
             btnSaveProfile.TabIndex = 2;
@@ -413,7 +413,7 @@
             // btnNewProfile
             // 
             btnNewProfile.Location = new Point(171, 33);
-            btnNewProfile.Margin = new Padding(2, 2, 2, 2);
+            btnNewProfile.Margin = new Padding(2);
             btnNewProfile.Name = "btnNewProfile";
             btnNewProfile.Size = new Size(80, 24);
             btnNewProfile.TabIndex = 1;
@@ -426,7 +426,7 @@
             cboProfiles.DropDownStyle = ComboBoxStyle.DropDownList;
             cboProfiles.FormattingEnabled = true;
             cboProfiles.Location = new Point(97, 10);
-            cboProfiles.Margin = new Padding(2, 2, 2, 2);
+            cboProfiles.Margin = new Padding(2);
             cboProfiles.Name = "cboProfiles";
             cboProfiles.Size = new Size(320, 23);
             cboProfiles.TabIndex = 0;
@@ -457,9 +457,9 @@
             tabPop3.Controls.Add(txtPopHost);
             tabPop3.Controls.Add(lblPopHost);
             tabPop3.Location = new Point(4, 24);
-            tabPop3.Margin = new Padding(2, 2, 2, 2);
+            tabPop3.Margin = new Padding(2);
             tabPop3.Name = "tabPop3";
-            tabPop3.Padding = new Padding(2, 2, 2, 2);
+            tabPop3.Padding = new Padding(2);
             tabPop3.Size = new Size(667, 399);
             tabPop3.TabIndex = 1;
             tabPop3.Text = "POP3";
@@ -468,7 +468,7 @@
             // txtPopLog
             // 
             txtPopLog.Location = new Point(13, 90);
-            txtPopLog.Margin = new Padding(2, 2, 2, 2);
+            txtPopLog.Margin = new Padding(2);
             txtPopLog.Multiline = true;
             txtPopLog.Name = "txtPopLog";
             txtPopLog.ReadOnly = true;
@@ -480,7 +480,7 @@
             // btnPopClearLog
             // 
             btnPopClearLog.Location = new Point(228, 56);
-            btnPopClearLog.Margin = new Padding(2, 2, 2, 2);
+            btnPopClearLog.Margin = new Padding(2);
             btnPopClearLog.Name = "btnPopClearLog";
             btnPopClearLog.Size = new Size(90, 28);
             btnPopClearLog.TabIndex = 10;
@@ -491,7 +491,7 @@
             // btnPopTest
             // 
             btnPopTest.Location = new Point(97, 56);
-            btnPopTest.Margin = new Padding(2, 2, 2, 2);
+            btnPopTest.Margin = new Padding(2);
             btnPopTest.Name = "btnPopTest";
             btnPopTest.Size = new Size(120, 28);
             btnPopTest.TabIndex = 9;
@@ -502,7 +502,7 @@
             // txtPopPassword
             // 
             txtPopPassword.Location = new Point(428, 31);
-            txtPopPassword.Margin = new Padding(2, 2, 2, 2);
+            txtPopPassword.Margin = new Padding(2);
             txtPopPassword.Name = "txtPopPassword";
             txtPopPassword.Size = new Size(226, 23);
             txtPopPassword.TabIndex = 8;
@@ -521,7 +521,7 @@
             // txtPopUsername
             // 
             txtPopUsername.Location = new Point(97, 31);
-            txtPopUsername.Margin = new Padding(2, 2, 2, 2);
+            txtPopUsername.Margin = new Padding(2);
             txtPopUsername.Name = "txtPopUsername";
             txtPopUsername.Size = new Size(253, 23);
             txtPopUsername.TabIndex = 6;
@@ -542,7 +542,7 @@
             chkPopSsl.Checked = true;
             chkPopSsl.CheckState = CheckState.Checked;
             chkPopSsl.Location = new Point(486, 6);
-            chkPopSsl.Margin = new Padding(2, 2, 2, 2);
+            chkPopSsl.Margin = new Padding(2);
             chkPopSsl.Name = "chkPopSsl";
             chkPopSsl.Size = new Size(82, 19);
             chkPopSsl.TabIndex = 4;
@@ -552,7 +552,7 @@
             // numPopPort
             // 
             numPopPort.Location = new Point(397, 5);
-            numPopPort.Margin = new Padding(2, 2, 2, 2);
+            numPopPort.Margin = new Padding(2);
             numPopPort.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             numPopPort.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             numPopPort.Name = "numPopPort";
@@ -573,7 +573,7 @@
             // txtPopHost
             // 
             txtPopHost.Location = new Point(97, 5);
-            txtPopHost.Margin = new Padding(2, 2, 2, 2);
+            txtPopHost.Margin = new Padding(2);
             txtPopHost.Name = "txtPopHost";
             txtPopHost.Size = new Size(253, 23);
             txtPopHost.TabIndex = 1;
@@ -603,9 +603,9 @@
             tabImap.Controls.Add(txtImapHost);
             tabImap.Controls.Add(lblImapHost);
             tabImap.Location = new Point(4, 24);
-            tabImap.Margin = new Padding(2, 2, 2, 2);
+            tabImap.Margin = new Padding(2);
             tabImap.Name = "tabImap";
-            tabImap.Padding = new Padding(2, 2, 2, 2);
+            tabImap.Padding = new Padding(2);
             tabImap.Size = new Size(667, 399);
             tabImap.TabIndex = 2;
             tabImap.Text = "IMAP";
@@ -614,7 +614,7 @@
             // txtImapLog
             // 
             txtImapLog.Location = new Point(13, 90);
-            txtImapLog.Margin = new Padding(2, 2, 2, 2);
+            txtImapLog.Margin = new Padding(2);
             txtImapLog.Multiline = true;
             txtImapLog.Name = "txtImapLog";
             txtImapLog.ReadOnly = true;
@@ -626,7 +626,7 @@
             // btnImapClearLog
             // 
             btnImapClearLog.Location = new Point(228, 56);
-            btnImapClearLog.Margin = new Padding(2, 2, 2, 2);
+            btnImapClearLog.Margin = new Padding(2);
             btnImapClearLog.Name = "btnImapClearLog";
             btnImapClearLog.Size = new Size(90, 28);
             btnImapClearLog.TabIndex = 10;
@@ -637,7 +637,7 @@
             // btnImapTest
             // 
             btnImapTest.Location = new Point(97, 56);
-            btnImapTest.Margin = new Padding(2, 2, 2, 2);
+            btnImapTest.Margin = new Padding(2);
             btnImapTest.Name = "btnImapTest";
             btnImapTest.Size = new Size(120, 28);
             btnImapTest.TabIndex = 9;
@@ -648,7 +648,7 @@
             // txtImapPassword
             // 
             txtImapPassword.Location = new Point(428, 31);
-            txtImapPassword.Margin = new Padding(2, 2, 2, 2);
+            txtImapPassword.Margin = new Padding(2);
             txtImapPassword.Name = "txtImapPassword";
             txtImapPassword.Size = new Size(226, 23);
             txtImapPassword.TabIndex = 8;
@@ -667,7 +667,7 @@
             // txtImapUsername
             // 
             txtImapUsername.Location = new Point(97, 31);
-            txtImapUsername.Margin = new Padding(2, 2, 2, 2);
+            txtImapUsername.Margin = new Padding(2);
             txtImapUsername.Name = "txtImapUsername";
             txtImapUsername.Size = new Size(253, 23);
             txtImapUsername.TabIndex = 6;
@@ -688,7 +688,7 @@
             chkImapSsl.Checked = true;
             chkImapSsl.CheckState = CheckState.Checked;
             chkImapSsl.Location = new Point(486, 6);
-            chkImapSsl.Margin = new Padding(2, 2, 2, 2);
+            chkImapSsl.Margin = new Padding(2);
             chkImapSsl.Name = "chkImapSsl";
             chkImapSsl.Size = new Size(82, 19);
             chkImapSsl.TabIndex = 4;
@@ -698,7 +698,7 @@
             // numImapPort
             // 
             numImapPort.Location = new Point(397, 5);
-            numImapPort.Margin = new Padding(2, 2, 2, 2);
+            numImapPort.Margin = new Padding(2);
             numImapPort.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             numImapPort.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             numImapPort.Name = "numImapPort";
@@ -719,7 +719,7 @@
             // txtImapHost
             // 
             txtImapHost.Location = new Point(97, 5);
-            txtImapHost.Margin = new Padding(2, 2, 2, 2);
+            txtImapHost.Margin = new Padding(2);
             txtImapHost.Name = "txtImapHost";
             txtImapHost.Size = new Size(253, 23);
             txtImapHost.TabIndex = 1;
@@ -740,7 +740,9 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(675, 427);
             Controls.Add(tabMain);
-            Margin = new Padding(2, 2, 2, 2);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            Margin = new Padding(2);
+            MaximizeBox = false;
             MinimumSize = new Size(691, 466);
             Name = "frmTester";
             StartPosition = FormStartPosition.CenterScreen;
