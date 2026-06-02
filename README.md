@@ -20,13 +20,13 @@ SMTPTester is a lightweight WinForms app for testing **SMTP**, **POP3**, and **I
 ## Screenshots
 
 ### SMTP
-![SMTP tab](SMTPTester/ScreenShots/screenshot1.png)
+![SMTP tab](SMTPTester/ScreenShots/1.png)
 
 ### POP3
-![POP3 tab](SMTPTester/ScreenShots/screenshot2.png)
+![POP3 tab](SMTPTester/ScreenShots/2.png)
 
 ### IMAP
-![IMAP tab](SMTPTester/ScreenShots/screenshot3.png)
+![IMAP tab](SMTPTester/ScreenShots/3.png)
 
 ## Requirements
 
